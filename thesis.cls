@@ -3,7 +3,7 @@
 
 \RequirePackage{iftex}
 
-\LoadClass[12pt,a4paper,twoside]{book}
+\LoadClass[11pt,a4paper,twoside]{book}
 % Mathematics
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
