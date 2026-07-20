@@ -70,9 +70,7 @@ Template được tổ chức để hỗ trợ các phần sau:
 
 Tên chương có thể được điều chỉnh phù hợp với đặc thù đề tài, nhưng phải bảo đảm nội dung đầy đủ, logic và thống nhất.
 
----
-
-## 2. Yêu cầu hệ thống
+## 2. Yêu cầu về cài đặt
 
 ### Thành phần bắt buộc
 
@@ -108,11 +106,7 @@ bibtex --version
 perl --version
 ```
 
-Lệnh `perl --version` đặc biệt cần kiểm tra khi sử dụng MiKTeX và `latexmk` trên Windows.
-
-Khi một lệnh không được nhận diện, cần kiểm tra lại việc cài đặt, biến môi trường `PATH`, sau đó đóng và mở lại terminal.
-
----
+Lệnh `perl --version` đặc biệt cần kiểm tra khi sử dụng MiKTeX và `latexmk` trên Windows. Khi một lệnh không được nhận diện, cần kiểm tra lại việc cài đặt, biến môi trường `PATH`, sau đó đóng và mở lại terminal.
 
 ## 3. Cấu trúc dự án
 
@@ -134,8 +128,6 @@ HCMUS_Thesis_Template/
 ├── LICENSE
 └── .gitignore
 ```
-
----
 
 ## 4. Chức năng của từng file và thư mục
 
