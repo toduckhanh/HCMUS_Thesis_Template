@@ -1,4 +1,4 @@
-# Mẫu trình bày Khóa luận tốt nghiệp, Đồ án tốt nghiệp và Báo cáo Seminar chuyên ngành HCMUS
+# Mẫu trình bày Khóa luận tốt nghiệp, Đồ án tốt nghiệp và Seminar chuyên ngành HCMUS
 
 ## Giới thiệu
 
